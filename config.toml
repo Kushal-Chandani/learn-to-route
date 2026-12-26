@@ -1,0 +1,5 @@
+# Settings for learn-to-route. Change a value, then run: python run.py
+
+seed = 0             # makes the random numbers repeatable
+n_questions = 2000   # how many simulated questions to generate
+cost_weight = 0.3    # reward = correct - cost_weight * normalised_cost
