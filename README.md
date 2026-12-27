@@ -4,6 +4,8 @@ Reinforcement learning for choosing prompts and models that get answers right wi
 
 Large language models usually answer more questions correctly than small ones, but they cost more. The same is true of step-by-step prompts compared with short ones. This project trains a **contextual bandit** to look at each question and choose the prompt and model that offer the best balance of accuracy and cost. It is tested in a simulator and on 800 real LLM responses.
 
+New to reinforcement learning? The [appendix](appendix.md) explains every key term in plain language.
+
 ## Research question
 
 **Does choosing a prompt and model for each question beat always using the single best combination?**
@@ -241,6 +243,7 @@ learn-to-route/
 ├── statistics_tools.py   Means and confidence intervals
 ├── tables.py             Summary tables and comparisons
 ├── plots.py              Charts
+├── appendix.md           Glossary of terms
 ├── data/                 Real questions and cached responses
 ├── results/              Saved charts and tables
 └── tests/                Automated tests
