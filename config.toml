@@ -3,6 +3,7 @@
 seed = 0             # makes the random numbers repeatable
 n_questions = 2000   # how many simulated questions to generate
 cost_weight = 0.3    # reward = correct - cost_weight * normalised_cost
+cost_weights_to_test = [0.0, 0.1, 0.3, 1.0]   # compared in the experiments
 
 n_runs = 20          # repeat the experiment this many times, reshuffling each time
 train_share = 0.7    # share of questions used for learning; the rest are for testing
