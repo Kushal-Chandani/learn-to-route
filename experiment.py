@@ -2,8 +2,15 @@
 
 import numpy as np
 
-from agents import BestFixedArmAgent, EpsilonGreedyAgent, RandomAgent
+from agents import (
+    BestFixedArmAgent,
+    EpsilonGreedyAgent,
+    LinUCBAgent,
+    RandomAgent,
+    ThompsonAgent,
+)
 from arms import N_ARMS
+from features import N_FEATURES
 from runner import evaluate_agent, run_oracle, train_agent
 
 
@@ -22,6 +29,13 @@ def make_agents(environment, train_ids, config, run):
         "best fixed arm": BestFixedArmAgent(environment.reward[train_ids]),
         "epsilon-greedy": EpsilonGreedyAgent(
             N_ARMS, config["epsilon"], np.random.default_rng([seed, 3, run])
+        ),
+        "LinUCB": LinUCBAgent(
+            N_ARMS, N_FEATURES, config["ridge"], config["linucb_alpha"]
+        ),
+        "Thompson sampling": ThompsonAgent(
+            N_ARMS, N_FEATURES, config["ridge"], config["thompson_spread"],
+            np.random.default_rng([seed, 4, run]),
         ),
     }
 

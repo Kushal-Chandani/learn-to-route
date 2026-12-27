@@ -13,6 +13,8 @@ COLOURS = {
     "random": "#8a8a8a",
     "best fixed arm": "#257de0",
     "epsilon-greedy": "#f47230",
+    "LinUCB": "#00b894",
+    "Thompson sampling": "#f2a600",
 }
 
 

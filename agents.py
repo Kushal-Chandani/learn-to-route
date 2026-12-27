@@ -83,3 +83,105 @@ class EpsilonGreedyAgent(Agent):
         self.values[arm] += (reward - self.values[arm]) / self.counts[arm]
         
         # raise NotImplementedError("EpsilonGreedyAgent.update is still a TODO")
+
+
+class LinearAgent(Agent):
+    """Shared part of LinUCB and Thompson sampling.
+
+    For each arm, it assumes: expected reward = weights @ context.
+    So each arm has its own small linear regression, stored as:
+
+        A[arm]: a matrix recording which contexts this arm has been tried on
+        b[arm]: a vector of those contexts, each multiplied by its reward
+
+    The estimated weights are inverse(A) @ b. The inverse of A also tells us how
+    unsure we are: it shrinks as the arm gathers more data.
+    """
+
+    def __init__(self, n_arms, n_features, ridge):
+        self.n_arms = n_arms
+        # Start A as a small multiple of the identity matrix, so that it can be
+        # inverted before there is any data. This is the "ridge" in ridge regression.
+        self.A = np.array([ridge * np.eye(n_features) for _ in range(n_arms)])
+        self.b = np.zeros((n_arms, n_features))
+
+    def estimate(self, arm):
+        """Return the arm's estimated weights and the inverse of its A matrix."""
+        A_inverse = np.linalg.inv(self.A[arm])
+        weights = A_inverse @ self.b[arm]
+        return weights, A_inverse
+
+    def update(self, context, arm, reward):
+        """Add one observation to the chosen arm's regression.
+
+        Maths, where x is the context (a vector of 5 numbers):
+
+            A_new = A_old + x x^T       (x x^T is a 5 by 5 matrix)
+            b_new = b_old + reward * x  (a vector of 5 numbers)
+
+        Hint: you need two lines, one for self.A[arm] and one for self.b[arm].
+        For x x^T, use np.outer(context, context). Writing context @ context
+        would give a single number instead of a matrix.
+        """
+        self.A[arm] += np.outer(context, context)
+        self.b[arm] += reward * context
+
+
+class LinUCBAgent(LinearAgent):
+    """Picks the arm with the highest optimistic guess of its reward.
+
+    UCB means "upper confidence bound": the estimated reward plus a bonus for
+    being unsure. An arm can win by looking good or by being poorly understood.
+    """
+
+    def __init__(self, n_arms, n_features, ridge, alpha):
+        super().__init__(n_arms, n_features, ridge)
+        self.alpha = alpha  # size of the bonus: larger means more exploring
+
+    def select_arm(self, context):
+        scores = [self.score(context, arm) for arm in range(self.n_arms)]
+        return int(np.argmax(scores))
+
+    def score(self, context, arm):
+        """Return the estimated reward plus the uncertainty bonus.
+
+        Maths, where x is the context:
+
+            score = weights^T x  +  alpha * sqrt(x^T A_inverse x)
+                    (estimate)      (bonus)
+
+        Hint: for 1-D numpy arrays, @ handles the transposes for you.
+        weights @ context is one number, and so is
+        context @ A_inverse @ context.
+        """
+        weights, A_inverse = self.estimate(arm)
+        alpha = 0 if self.frozen else self.alpha  # no bonus during testing
+
+        estimate = weights @ context
+        bonus = alpha * np.sqrt(context @ A_inverse @ context)
+        return estimate + bonus
+
+
+class ThompsonAgent(LinearAgent):
+    """Picks the arm that looks best under one random but plausible guess.
+
+    For each arm it draws weights from a normal distribution centred on the
+    estimate. An arm with little data has a wide distribution, so it sometimes
+    draws a high value and gets tried.
+    """
+
+    def __init__(self, n_arms, n_features, ridge, spread, rng):
+        super().__init__(n_arms, n_features, ridge)
+        self.spread = spread  # width of the draws: larger means more exploring
+        self.rng = rng
+
+    def select_arm(self, context):
+        scores = []
+        for arm in range(self.n_arms):
+            weights, A_inverse = self.estimate(arm)
+            if not self.frozen:
+                weights = self.rng.multivariate_normal(
+                    mean=weights, cov=self.spread**2 * A_inverse, method="cholesky"
+                )
+            scores.append(weights @ context)
+        return int(np.argmax(scores))

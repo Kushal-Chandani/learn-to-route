@@ -8,3 +8,7 @@ n_runs = 20          # repeat the experiment this many times, reshuffling each t
 train_share = 0.7    # share of questions used for learning; the rest are for testing
 
 epsilon = 0.1        # epsilon-greedy: how often to try a random arm
+
+ridge = 1.0            # LinUCB and Thompson: pulls early estimates towards zero
+linucb_alpha = 1.0     # LinUCB: size of the uncertainty bonus
+thompson_spread = 0.5  # Thompson: how widely the random guesses vary
