@@ -80,7 +80,7 @@ def plot_average_reward(summaries, path):
     axes.margins(x=0.15)
     axes.set_ylim(len(summary) - 0.5, -0.7)  # first agent at the top
     figure.suptitle("Average reward on test questions (higher is better)")
-    figure.supxlabel("Average reward (95% intervals are drawn, but most are narrower than the dots)", fontsize=10)
+    figure.supxlabel("Average reward (line = 95% interval, hidden where it is narrower than the dot)", fontsize=10)
     save(figure, path)
 
 
@@ -110,16 +110,18 @@ def plot_accuracy_versus_cost(summaries, path):
         # Cost weights that land on the same point share one label, such as "0, 0.1".
         labels = {}
         for cost_weight, x, y in zip(summaries, points(name, "cost"), points(name, "accuracy")):
-            labels.setdefault((round(x, 2), round(y, 2)), []).append(f"{cost_weight:g}")
-        for point, weights in labels.items():
-            axes.annotate(", ".join(weights), point, xytext=(0, -18), ha="center",
-                          textcoords="offset points", fontsize=9)
+            labels.setdefault((round(x, 2), round(y, 3)), []).append(f"{cost_weight:g}")
+        # Put labels below and above in turn, so that close points stay readable.
+        for number, (point, weights) in enumerate(labels.items()):
+            axes.annotate(", ".join(weights), point, ha="center", fontsize=9,
+                          xytext=(0, -18 if number % 2 == 0 else 10),
+                          textcoords="offset points")
 
         axes.set_title(name, loc="left", fontsize=11)
-        axes.legend(frameon=False, loc="lower right", fontsize=9)
+        axes.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.1),
+                    ncols=3, fontsize=8, columnspacing=1, handletextpad=0.4)
+        axes.margins(0.15)
         tidy(axes)
-    axes.set_xlim(-0.05, 1.05)
-    axes.set_ylim(0.45, 1.0)
     figure.suptitle("Accuracy versus cost on test questions (top left is best; "
                     "numbers show cost_weight)")
     figure.supxlabel("Average normalised cost", fontsize=10)

@@ -13,3 +13,31 @@ epsilon = 0.1        # epsilon-greedy: how often to try a random arm
 ridge = 1.0            # LinUCB and Thompson: pulls early estimates towards zero
 linucb_alpha = 1.0     # LinUCB: size of the uncertainty bonus
 thompson_spread = 0.5  # Thompson: how widely the random guesses vary
+
+# Real LLMs, used by collect.py. Prices are dollars per million tokens, from
+# OpenAI's pricing page on 2026-12-27.
+#
+# To use Ollama instead: set base_url to "http://localhost:11434/v1", put any
+# text in the API key variable, use your local model names, set
+# max_tokens_option to "max_tokens", and set options to {}. Local calls are
+# free, so invent prices if you want cost to matter.
+[llm]
+base_url = "https://api.openai.com/v1"
+api_key_variable = "OPENAI_API_KEY"   # the name of the variable, never the key itself
+max_output_tokens = 1500              # longer replies are cut off
+max_tokens_option = "max_completion_tokens"
+parallel_calls = 8
+
+# Hidden reasoning is switched off, so that the prompt decides how much the
+# model thinks before it answers.
+[llm.models.small]
+name = "gpt-6-luna"
+input_price = 0.10
+output_price = 0.50
+options = { reasoning_effort = "none" }
+
+[llm.models.large]
+name = "gpt-6.1-terra"
+input_price = 1.00
+output_price = 5.00
+options = { reasoning_effort = "none" }

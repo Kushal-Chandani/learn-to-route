@@ -1,0 +1,1202 @@
+[
+ {
+  "text": "What is 377 + 136?",
+  "category": "arithmetic",
+  "answer": "513",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 40 rolls in the morning and 30 in the afternoon, then sells 15 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "55",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the capital of Burkina Faso? A) Ouagadougou B) Niamey C) Lome D) Bamako",
+  "category": "factual",
+  "answer": "A",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 12 of the word 'communication'?",
+  "category": "text",
+  "answer": "o",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 60 * 14?",
+  "category": "arithmetic",
+  "answer": "840",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 4 boxes of pens with 68 pens in each box and shares them equally between 17 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "16",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the capital of Kyrgyzstan? A) Ashgabat B) Tashkent C) Dushanbe D) Bishkek",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 'n' appear in the word 'communication'?",
+  "category": "text",
+  "answer": "2",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 45 * 52 - 982?",
+  "category": "arithmetic",
+  "answer": "1358",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 800 dollars. It is reduced by 30 percent, and then a 14 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "574",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the capital of Kazakhstan? A) Almaty B) Tashkent C) Astana D) Bishkek",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: basketball, mountain, restaurant, communication, pineapple.",
+  "category": "text",
+  "answer": "basketball, communication, mountain, pineapple, restaurant",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 705 * 614?",
+  "category": "arithmetic",
+  "answer": "432870",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 7 years older than Leo. In 8 years, their ages will add up to 53. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "15",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the capital of Australia? A) Perth B) Sydney C) Canberra D) Melbourne",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'restaurant'.",
+  "category": "text",
+  "answer": "tnaruatser",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 888 * 81 + 171 * 39.",
+  "category": "arithmetic",
+  "answer": "78597",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 3 litres per minute and pump B fills 14 litres per minute. Pump A runs alone for 8 minutes, then both pumps run together until the tank holds 228 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "20",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which element has atomic number 74? A) Osmium B) Tungsten C) Tantalum D) Rhenium",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: strawberry, crocodile, notebook, triangle, chocolate.",
+  "category": "text",
+  "answer": "yekee",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 901 + 279?",
+  "category": "arithmetic",
+  "answer": "1180",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 150 rolls in the morning and 190 in the afternoon, then sells 9 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "331",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which element has the symbol Sb? A) Strontium B) Tin C) Antimony D) Selenium",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 7 of the word 'adventure'?",
+  "category": "text",
+  "answer": "u",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 42 * 99?",
+  "category": "arithmetic",
+  "answer": "4158",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 17 boxes of pens with 60 pens in each box and shares them equally between 15 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "68",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which metal is liquid at room temperature? A) Tin B) Mercury C) Zinc D) Lead",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 'b' appear in the word 'butterfly'?",
+  "category": "text",
+  "answer": "1",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 76 * 97 - 971?",
+  "category": "arithmetic",
+  "answer": "6401",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 200 dollars. It is reduced by 40 percent, and then a 17 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "137",
+  "answer_type": "number"
+ },
+ {
+  "text": "In which year was the Peace of Westphalia signed? A) 1715 B) 1618 C) 1648 D) 1555",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: helicopter, refrigerator, mountain, language, adventure.",
+  "category": "text",
+  "answer": "adventure, helicopter, language, mountain, refrigerator",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 973 * 339?",
+  "category": "arithmetic",
+  "answer": "329847",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 10 years older than Leo. In 12 years, their ages will add up to 62. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "14",
+  "answer_type": "number"
+ },
+ {
+  "text": "In which year did the Berlin Wall fall? A) 1985 B) 1991 C) 1987 D) 1989",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'basketball'.",
+  "category": "text",
+  "answer": "llabteksab",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 936 * 78 + 341 * 25.",
+  "category": "arithmetic",
+  "answer": "81533",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 4 litres per minute and pump B fills 11 litres per minute. Pump A runs alone for 17 minutes, then both pumps run together until the tank holds 248 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "29",
+  "answer_type": "number"
+ },
+ {
+  "text": "In which year did the Suez Canal open? A) 1869 B) 1859 C) 1879 D) 1889",
+  "category": "factual",
+  "answer": "A",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: crocodile, refrigerator, butterfly, university, mountain.",
+  "category": "text",
+  "answer": "eryyn",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 800 + 359?",
+  "category": "arithmetic",
+  "answer": "1159",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 160 rolls in the morning and 120 in the afternoon, then sells 51 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "229",
+  "answer_type": "number"
+ },
+ {
+  "text": "In which year was the Battle of Hastings? A) 1215 B) 1066 C) 1042 D) 1087",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 7 of the word 'butterfly'?",
+  "category": "text",
+  "answer": "f",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 44 * 19?",
+  "category": "arithmetic",
+  "answer": "836",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 17 boxes of pens with 76 pens in each box and shares them equally between 19 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "68",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which dynasty first unified imperial China? A) Tang B) Qin C) Ming D) Han",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 'a' appear in the word 'pineapple'?",
+  "category": "text",
+  "answer": "1",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 21 * 18 - 571?",
+  "category": "arithmetic",
+  "answer": "-193",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 900 dollars. It is reduced by 40 percent, and then a 13 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "553",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who painted The Garden of Earthly Delights? A) Albrecht Durer B) Pieter Bruegel C) Hieronymus Bosch D) Jan van Eyck",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: communication, language, butterfly, notebook, adventure.",
+  "category": "text",
+  "answer": "adventure, butterfly, communication, language, notebook",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 342 * 558?",
+  "category": "arithmetic",
+  "answer": "190836",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 17 years older than Leo. In 13 years, their ages will add up to 77. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "17",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who wrote The Master and Margarita? A) Boris Pasternak B) Ivan Turgenev C) Mikhail Bulgakov D) Leo Tolstoy",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'sandwich'.",
+  "category": "text",
+  "answer": "hciwdnas",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 965 * 58 + 773 * 96.",
+  "category": "arithmetic",
+  "answer": "130178",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 13 litres per minute and pump B fills 17 litres per minute. Pump A runs alone for 19 minutes, then both pumps run together until the tank holds 607 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "31",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who wrote One Hundred Years of Solitude? A) Pablo Neruda B) Jorge Luis Borges C) Gabriel Garcia Marquez D) Isabel Allende",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: notebook, strawberry, university, hospital, wonderful.",
+  "category": "text",
+  "answer": "kyyll",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 573 + 776?",
+  "category": "arithmetic",
+  "answer": "1349",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 110 rolls in the morning and 80 in the afternoon, then sells 12 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "178",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who wrote Things Fall Apart? A) Ben Okri B) Chinua Achebe C) Wole Soyinka D) Ngugi wa Thiong'o",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 5 of the word 'telescope'?",
+  "category": "text",
+  "answer": "s",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 43 * 71?",
+  "category": "arithmetic",
+  "answer": "3053",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 18 boxes of pens with 52 pens in each box and shares them equally between 13 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "72",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who wrote the Critique of Pure Reason? A) Georg Hegel B) Gottfried Leibniz C) David Hume D) Immanuel Kant",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 'n' appear in the word 'sandwich'?",
+  "category": "text",
+  "answer": "1",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 19 * 40 - 886?",
+  "category": "arithmetic",
+  "answer": "-126",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 300 dollars. It is reduced by 40 percent, and then a 18 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "198",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who composed The Rite of Spring? A) Dmitri Shostakovich B) Igor Stravinsky C) Sergei Prokofiev D) Sergei Rachmaninoff",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: mountain, communication, notebook, neighbourhood, pineapple.",
+  "category": "text",
+  "answer": "communication, mountain, neighbourhood, notebook, pineapple",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 421 * 386?",
+  "category": "arithmetic",
+  "answer": "162506",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 4 years older than Leo. In 15 years, their ages will add up to 40. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "3",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who composed the opera Aida? A) Giuseppe Verdi B) Georges Bizet C) Giacomo Puccini D) Gioachino Rossini",
+  "category": "factual",
+  "answer": "A",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'keyboard'.",
+  "category": "text",
+  "answer": "draobyek",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 966 * 99 + 138 * 56.",
+  "category": "arithmetic",
+  "answer": "103362",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 16 litres per minute and pump B fills 14 litres per minute. Pump A runs alone for 11 minutes, then both pumps run together until the tank holds 536 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "23",
+  "answer_type": "number"
+ },
+ {
+  "text": "How many symphonies did Beethoven complete? A) 5 B) 7 C) 9 D) 41",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: adventure, notebook, crocodile, neighbourhood, photograph.",
+  "category": "text",
+  "answer": "ekedh",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 205 + 536?",
+  "category": "arithmetic",
+  "answer": "741",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 30 rolls in the morning and 100 in the afternoon, then sells 9 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "121",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who discovered penicillin? A) Robert Koch B) Edward Jenner C) Louis Pasteur D) Alexander Fleming",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 6 of the word 'keyboard'?",
+  "category": "text",
+  "answer": "a",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 43 * 73?",
+  "category": "arithmetic",
+  "answer": "3139",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 4 boxes of pens with 72 pens in each box and shares them equally between 18 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "16",
+  "answer_type": "number"
+ },
+ {
+  "text": "Who was the first woman to win a Nobel Prize? A) Marie Curie B) Jane Addams C) Lise Meitner D) Dorothy Hodgkin",
+  "category": "factual",
+  "answer": "A",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 't' appear in the word 'mountain'?",
+  "category": "text",
+  "answer": "1",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 49 * 39 - 976?",
+  "category": "arithmetic",
+  "answer": "935",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 600 dollars. It is reduced by 40 percent, and then a 15 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "375",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which programming language did Guido van Rossum create? A) Ruby B) Java C) Perl D) Python",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: television, basketball, sandwich, helicopter, mountain.",
+  "category": "text",
+  "answer": "basketball, helicopter, mountain, sandwich, television",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 507 * 528?",
+  "category": "arithmetic",
+  "answer": "267696",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 3 years older than Leo. In 10 years, their ages will add up to 51. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "14",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which river flows through Baghdad? A) Jordan B) Karun C) Euphrates D) Tigris",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'calendar'.",
+  "category": "text",
+  "answer": "radnelac",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 612 * 15 + 205 * 22.",
+  "category": "arithmetic",
+  "answer": "13690",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 17 litres per minute and pump B fills 16 litres per minute. Pump A runs alone for 12 minutes, then both pumps run together until the tank holds 600 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "24",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the second longest river in Africa? A) Orange B) Niger C) Zambezi D) Congo",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: television, sandwich, hospital, butterfly, neighbourhood.",
+  "category": "text",
+  "answer": "nhlyd",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 281 + 352?",
+  "category": "arithmetic",
+  "answer": "633",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 190 rolls in the morning and 60 in the afternoon, then sells 57 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "193",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the deepest lake in the world? A) Caspian Sea B) Lake Tanganyika C) Lake Superior D) Lake Baikal",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 7 of the word 'elephant'?",
+  "category": "text",
+  "answer": "n",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 31 * 43?",
+  "category": "arithmetic",
+  "answer": "1333",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 9 boxes of pens with 24 pens in each box and shares them equally between 6 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "36",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which country has the most natural lakes? A) Russia B) Canada C) Finland D) United States",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 't' appear in the word 'university'?",
+  "category": "text",
+  "answer": "1",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 13 * 23 - 745?",
+  "category": "arithmetic",
+  "answer": "-446",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 400 dollars. It is reduced by 10 percent, and then a 13 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "373",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the highest mountain in Africa? A) Mount Kenya B) Kilimanjaro C) Mount Stanley D) Ras Dashen",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: crocodile, butterfly, telescope, communication, wonderful.",
+  "category": "text",
+  "answer": "butterfly, communication, crocodile, telescope, wonderful",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 254 * 381?",
+  "category": "arithmetic",
+  "answer": "96774",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 5 years older than Leo. In 15 years, their ages will add up to 55. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "10",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the highest mountain in South America? A) Ojos del Salado B) Huascaran C) Aconcagua D) Chimborazo",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'chocolate'.",
+  "category": "text",
+  "answer": "etalocohc",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 472 * 85 + 679 * 32.",
+  "category": "arithmetic",
+  "answer": "61848",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 5 litres per minute and pump B fills 15 litres per minute. Pump A runs alone for 8 minutes, then both pumps run together until the tank holds 280 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "20",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which strait separates Spain and Morocco? A) Gibraltar B) Bosphorus C) Hormuz D) Malacca",
+  "category": "factual",
+  "answer": "A",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: notebook, language, photograph, butterfly, strawberry.",
+  "category": "text",
+  "answer": "kehyy",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 452 + 138?",
+  "category": "arithmetic",
+  "answer": "590",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 100 rolls in the morning and 140 in the afternoon, then sells 51 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "189",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which strait separates Asia and North America? A) Bass Strait B) Davis Strait C) Bering Strait D) Cook Strait",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 9 of the word 'university'?",
+  "category": "text",
+  "answer": "t",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 95 * 19?",
+  "category": "arithmetic",
+  "answer": "1805",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 18 boxes of pens with 24 pens in each box and shares them equally between 6 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "72",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the largest moon of Saturn? A) Iapetus B) Titan C) Enceladus D) Rhea",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 'o' appear in the word 'photograph'?",
+  "category": "text",
+  "answer": "2",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 36 * 80 - 406?",
+  "category": "arithmetic",
+  "answer": "2474",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 600 dollars. It is reduced by 40 percent, and then a 4 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "364",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which planet does the moon Triton orbit? A) Neptune B) Uranus C) Saturn D) Jupiter",
+  "category": "factual",
+  "answer": "A",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: helicopter, crocodile, pineapple, hospital, triangle.",
+  "category": "text",
+  "answer": "crocodile, helicopter, hospital, pineapple, triangle",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 472 * 415?",
+  "category": "arithmetic",
+  "answer": "195880",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 13 years older than Leo. In 15 years, their ages will add up to 71. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "14",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which planet has the shortest day? A) Saturn B) Neptune C) Jupiter D) Earth",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'crocodile'.",
+  "category": "text",
+  "answer": "elidocorc",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 905 * 26 + 149 * 67.",
+  "category": "arithmetic",
+  "answer": "33513",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 3 litres per minute and pump B fills 15 litres per minute. Pump A runs alone for 6 minutes, then both pumps run together until the tank holds 234 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "18",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the most abundant gas in Earth's atmosphere? A) Argon B) Carbon dioxide C) Oxygen D) Nitrogen",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: butterfly, crocodile, pineapple, hospital, mountain.",
+  "category": "text",
+  "answer": "yeeln",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 147 + 272?",
+  "category": "arithmetic",
+  "answer": "419",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 100 rolls in the morning and 40 in the afternoon, then sells 45 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "95",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the third most abundant gas in dry air? A) Neon B) Argon C) Carbon dioxide D) Helium",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 8 of the word 'butterfly'?",
+  "category": "text",
+  "answer": "l",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 43 * 65?",
+  "category": "arithmetic",
+  "answer": "2795",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 12 boxes of pens with 12 pens in each box and shares them equally between 3 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "48",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which mineral has a hardness of 9 on the Mohs scale? A) Topaz B) Quartz C) Diamond D) Corundum",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 'w' appear in the word 'sandwich'?",
+  "category": "text",
+  "answer": "1",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 49 * 61 - 261?",
+  "category": "arithmetic",
+  "answer": "2728",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 200 dollars. It is reduced by 10 percent, and then a 12 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "192",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which mineral has a hardness of 10 on the Mohs scale? A) Corundum B) Quartz C) Diamond D) Topaz",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: butterfly, calendar, umbrella, elephant, pineapple.",
+  "category": "text",
+  "answer": "butterfly, calendar, elephant, pineapple, umbrella",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 643 * 137?",
+  "category": "arithmetic",
+  "answer": "88091",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 11 years older than Leo. In 18 years, their ages will add up to 81. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "17",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the SI unit of magnetic flux? A) Henry B) Farad C) Weber D) Tesla",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'television'.",
+  "category": "text",
+  "answer": "noisivelet",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 112 * 62 + 643 * 27.",
+  "category": "arithmetic",
+  "answer": "24305",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 10 litres per minute and pump B fills 7 litres per minute. Pump A runs alone for 15 minutes, then both pumps run together until the tank holds 354 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "27",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the SI unit of inductance? A) Siemens B) Farad C) Henry D) Weber",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: crocodile, refrigerator, calendar, adventure, neighbourhood.",
+  "category": "text",
+  "answer": "erred",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 489 + 502?",
+  "category": "arithmetic",
+  "answer": "991",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 110 rolls in the morning and 30 in the afternoon, then sells 18 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "122",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the longest bone in the human body? A) Humerus B) Fibula C) Femur D) Tibia",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 8 of the word 'pineapple'?",
+  "category": "text",
+  "answer": "l",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 62 * 99?",
+  "category": "arithmetic",
+  "answer": "6138",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 9 boxes of pens with 28 pens in each box and shares them equally between 7 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "36",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the smallest bone in the human body? A) Malleus B) Stapes C) Patella D) Incus",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 'n' appear in the word 'calendar'?",
+  "category": "text",
+  "answer": "1",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 67 * 90 - 970?",
+  "category": "arithmetic",
+  "answer": "5060",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 200 dollars. It is reduced by 40 percent, and then a 19 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "139",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which organ produces insulin? A) Pancreas B) Spleen C) Liver D) Kidney",
+  "category": "factual",
+  "answer": "A",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: calendar, mountain, umbrella, adventure, television.",
+  "category": "text",
+  "answer": "adventure, calendar, mountain, television, umbrella",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 353 * 494?",
+  "category": "arithmetic",
+  "answer": "174382",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 18 years older than Leo. In 19 years, their ages will add up to 76. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "10",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which enzyme in saliva breaks down starch? A) Lipase B) Amylase C) Pepsin D) Trypsin",
+  "category": "factual",
+  "answer": "B",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'mountain'.",
+  "category": "text",
+  "answer": "niatnuom",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 513 * 53 + 363 * 66.",
+  "category": "arithmetic",
+  "answer": "51147",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 15 litres per minute and pump B fills 19 litres per minute. Pump A runs alone for 11 minutes, then both pumps run together until the tank holds 573 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "23",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which vitamin prevents scurvy? A) Vitamin D B) Vitamin A C) Vitamin C D) Vitamin K",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: university, umbrella, dangerous, calendar, adventure.",
+  "category": "text",
+  "answer": "yasre",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 450 + 203?",
+  "category": "arithmetic",
+  "answer": "653",
+  "answer_type": "number"
+ },
+ {
+  "text": "A baker makes 190 rolls in the morning and 140 in the afternoon, then sells 51 of them. How many rolls are left?",
+  "category": "word_problem",
+  "answer": "279",
+  "answer_type": "number"
+ },
+ {
+  "text": "Which vitamin deficiency causes beriberi? A) Vitamin B1 B) Vitamin E C) Vitamin C D) Vitamin B12",
+  "category": "factual",
+  "answer": "A",
+  "answer_type": "choice"
+ },
+ {
+  "text": "What is letter number 9 of the word 'crocodile'?",
+  "category": "text",
+  "answer": "e",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 74 * 62?",
+  "category": "arithmetic",
+  "answer": "4588",
+  "answer_type": "number"
+ },
+ {
+  "text": "A school orders 15 boxes of pens with 28 pens in each box and shares them equally between 7 classes. How many pens does each class get?",
+  "category": "word_problem",
+  "answer": "60",
+  "answer_type": "number"
+ },
+ {
+  "text": "How many chambers does a fish's heart have? A) 1 B) 3 C) 2 D) 4",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "How many times does the letter 'u' appear in the word 'language'?",
+  "category": "text",
+  "answer": "1",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is 78 * 16 - 944?",
+  "category": "arithmetic",
+  "answer": "304",
+  "answer_type": "number"
+ },
+ {
+  "text": "A coat costs 900 dollars. It is reduced by 10 percent, and then a 6 dollar delivery fee is added. How many dollars is the total?",
+  "category": "word_problem",
+  "answer": "816",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the currency of Hungary? A) Koruna B) Zloty C) Forint D) Leu",
+  "category": "factual",
+  "answer": "C",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Sort these words alphabetically: helicopter, adventure, calendar, keyboard, refrigerator.",
+  "category": "text",
+  "answer": "adventure, calendar, helicopter, keyboard, refrigerator",
+  "answer_type": "text"
+ },
+ {
+  "text": "What is 323 * 889?",
+  "category": "arithmetic",
+  "answer": "287147",
+  "answer_type": "number"
+ },
+ {
+  "text": "Mia is 17 years older than Leo. In 13 years, their ages will add up to 63. How old is Leo now?",
+  "category": "word_problem",
+  "answer": "10",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the currency of Vietnam? A) Baht B) Riel C) Kip D) Dong",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Reverse the letters of the word 'adventure'.",
+  "category": "text",
+  "answer": "erutnevda",
+  "answer_type": "text"
+ },
+ {
+  "text": "Calculate 108 * 90 + 160 * 96.",
+  "category": "arithmetic",
+  "answer": "25080",
+  "answer_type": "number"
+ },
+ {
+  "text": "Pump A fills 7 litres per minute and pump B fills 12 litres per minute. Pump A runs alone for 9 minutes, then both pumps run together until the tank holds 291 litres. How many minutes does pump A run in total?",
+  "category": "word_problem",
+  "answer": "21",
+  "answer_type": "number"
+ },
+ {
+  "text": "What is the official language of Brazil? A) Spanish B) French C) English D) Portuguese",
+  "category": "factual",
+  "answer": "D",
+  "answer_type": "choice"
+ },
+ {
+  "text": "Join the last letter of each of these words, in order: mountain, basketball, telescope, language, adventure.",
+  "category": "text",
+  "answer": "nleee",
+  "answer_type": "text"
+ }
+]

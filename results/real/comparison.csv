@@ -1,0 +1,9 @@
+cost_weight,agent,gain,gain_ci,verdict
+0.0,LinUCB,-0.01,0.01114659039730895,no clear difference
+0.0,Thompson sampling,-0.017499999999999998,0.010877607926525774,WORSE than best fixed arm
+0.1,LinUCB,-0.01241864951768489,0.007964220084397984,WORSE than best fixed arm
+0.1,Thompson sampling,-0.019586495176848878,0.00903992534252946,WORSE than best fixed arm
+0.3,LinUCB,-0.0021537647374062162,0.006609120503875762,no clear difference
+0.3,Thompson sampling,-0.020461562165058948,0.01106015302835061,WORSE than best fixed arm
+1.0,LinUCB,-0.010125000000000002,0.00760343862099223,WORSE than best fixed arm
+1.0,Thompson sampling,-0.016958735262593783,0.010388535241936267,WORSE than best fixed arm
