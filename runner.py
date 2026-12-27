@@ -5,7 +5,7 @@ import pandas as pd
 from oracle import oracle_arms
 
 
-def run_agent(environment, agent, question_ids):
+def train_agent(environment, agent, question_ids):
     """Let the agent answer questions one at a time, learning as it goes."""
     chosen_arms = []
     for question_id in question_ids:
@@ -14,6 +14,16 @@ def run_agent(environment, agent, question_ids):
         reward = environment.step(question_id, arm)
         agent.update(context, arm, reward)
         chosen_arms.append(arm)
+    return build_log(environment, question_ids, chosen_arms)
+
+
+def evaluate_agent(environment, agent, question_ids):
+    """Let the agent answer questions without learning or exploring."""
+    agent.frozen = True
+    chosen_arms = [
+        agent.select_arm(environment.get_context(question_id))
+        for question_id in question_ids
+    ]
     return build_log(environment, question_ids, chosen_arms)
 
 

@@ -2,7 +2,7 @@ import numpy as np
 
 from agents import RandomAgent
 from arms import N_ARMS
-from runner import run_agent, run_oracle
+from runner import train_agent, run_oracle
 from simulator import make_simulated_environment
 
 
@@ -34,7 +34,7 @@ def test_agent_is_updated_with_the_reward_of_its_own_arm():
     environment = make_environment(n_questions=10)
     agent = RecordingAgent()
     question_ids = np.array([3, 0, 7])
-    run_agent(environment, agent, question_ids)
+    train_agent(environment, agent, question_ids)
 
     assert len(agent.updates) == 3
     for question_id, (context, arm, reward) in zip(question_ids, agent.updates):
@@ -47,7 +47,7 @@ def test_oracle_has_zero_regret_and_beats_random():
     environment = make_environment()
     question_ids = np.arange(len(environment))
     random_agent = RandomAgent(N_ARMS, np.random.default_rng(1))
-    random_log = run_agent(environment, random_agent, question_ids)
+    random_log = train_agent(environment, random_agent, question_ids)
     oracle_log = run_oracle(environment, question_ids)
 
     assert np.allclose(oracle_log["regret"], 0)

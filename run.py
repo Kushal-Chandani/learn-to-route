@@ -1,52 +1,47 @@
 """Run the experiments: python run.py"""
 
 import tomllib
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-from agents import RandomAgent
-from arms import ARM_NAMES, N_ARMS
-from runner import run_agent, run_oracle
+from experiment import run_experiment
+from plots import plot_cumulative_regret
 from simulator import make_simulated_environment
+from statistics_tools import mean_and_ci
+
+RESULTS_FOLDER = Path("results")
 
 
-def summarise(log):
-    return {
-        "accuracy": log["correct"].mean(),
-        "average cost": log["cost"].mean(),
-        "average reward": log["reward"].mean(),
-        "total regret": log["regret"].sum(),
-    }
+def summarise(logs):
+    """Describe one agent's runs as text: mean and 95% interval of each measure."""
+    summary = {}
+    for column in ["correct", "cost", "reward", "regret"]:
+        mean, ci = mean_and_ci([log[column].mean() for log in logs])
+        summary[column] = f"{mean:.3f} +/- {ci:.3f}"
+    return summary
 
 
 def main():
     with open("config.toml", "rb") as file:
         config = tomllib.load(file)
-    seed = config["seed"]
+    RESULTS_FOLDER.mkdir(exist_ok=True)
 
-    # Two separate random streams, so the agent's choices are unrelated to the
-    # coin flips that decide which answers are correct.
-    world_rng = np.random.default_rng([seed, 0])
-    agent_rng = np.random.default_rng([seed, 1])
-
+    world_rng = np.random.default_rng([config["seed"], 0])
     environment = make_simulated_environment(
         config["n_questions"], config["cost_weight"], world_rng
     )
-    question_ids = np.arange(len(environment))
+    train_logs, test_logs = run_experiment(environment, config)
 
-    random_log = run_agent(environment, RandomAgent(N_ARMS, agent_rng), question_ids)
-    oracle_log = run_oracle(environment, question_ids)
+    print(f"\nAverage per TEST question, {config['n_runs']} runs, "
+          f"cost_weight = {config['cost_weight']}:")
+    table = pd.DataFrame({name: summarise(logs) for name, logs in test_logs.items()}).T
+    print(table.to_string())
 
-    print(f"{len(environment)} simulated questions, cost_weight = {config['cost_weight']}")
-
-    print("\nHidden expected reward of each arm (agents never see this):")
-    expected = pd.DataFrame(environment.expected_reward, columns=ARM_NAMES)
-    print(expected.groupby(environment.questions["category"]).mean().round(3).to_string())
-
-    print("\nResults:")
-    results = pd.DataFrame({"random": summarise(random_log), "oracle": summarise(oracle_log)})
-    print(results.T.round(3).to_string())
+    plot_path = RESULTS_FOLDER / "cumulative_regret.png"
+    plot_cumulative_regret(train_logs, plot_path)
+    print(f"\nSaved {plot_path}")
 
 
 if __name__ == "__main__":
